@@ -1,0 +1,7 @@
+bin/
+*.log
+.cdc-reader.pid
+.table-churner.pid
+.create_tables.cql
+cdc-reader
+table-churner

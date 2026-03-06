@@ -1,0 +1,49 @@
+# github.com/gocql/gocql v1.7.0 => github.com/scylladb/gocql v1.17.0
+## explicit; go 1.25.0
+github.com/gocql/gocql
+github.com/gocql/gocql/debounce
+github.com/gocql/gocql/internal/lru
+github.com/gocql/gocql/internal/murmur
+github.com/gocql/gocql/internal/streams
+github.com/gocql/gocql/internal/tests
+github.com/gocql/gocql/serialization/ascii
+github.com/gocql/gocql/serialization/bigint
+github.com/gocql/gocql/serialization/blob
+github.com/gocql/gocql/serialization/boolean
+github.com/gocql/gocql/serialization/counter
+github.com/gocql/gocql/serialization/cqlint
+github.com/gocql/gocql/serialization/cqltime
+github.com/gocql/gocql/serialization/date
+github.com/gocql/gocql/serialization/decimal
+github.com/gocql/gocql/serialization/double
+github.com/gocql/gocql/serialization/duration
+github.com/gocql/gocql/serialization/float
+github.com/gocql/gocql/serialization/inet
+github.com/gocql/gocql/serialization/smallint
+github.com/gocql/gocql/serialization/text
+github.com/gocql/gocql/serialization/timestamp
+github.com/gocql/gocql/serialization/timeuuid
+github.com/gocql/gocql/serialization/tinyint
+github.com/gocql/gocql/serialization/uuid
+github.com/gocql/gocql/serialization/varchar
+github.com/gocql/gocql/serialization/varint
+github.com/gocql/gocql/tablets
+# github.com/google/uuid v1.6.0
+## explicit
+github.com/google/uuid
+# github.com/klauspost/compress v1.18.1
+## explicit; go 1.23
+github.com/klauspost/compress/internal/le
+github.com/klauspost/compress/internal/race
+github.com/klauspost/compress/s2
+# github.com/scylladb/scylla-cdc-go v1.2.0
+## explicit; go 1.25.0
+github.com/scylladb/scylla-cdc-go
+# golang.org/x/sync v0.19.0
+## explicit; go 1.24.0
+golang.org/x/sync/errgroup
+golang.org/x/sync/semaphore
+# gopkg.in/inf.v0 v0.9.1
+## explicit
+gopkg.in/inf.v0
+# github.com/gocql/gocql => github.com/scylladb/gocql v1.17.0
